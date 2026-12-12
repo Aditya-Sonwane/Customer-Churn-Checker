@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "params": {
+    "n_neighbors": 101,
+    "p": 2
+  },
+  "comparison": {
+    "Always answer 'stays'": {
+      "cv_accuracy": 0.79625,
+      "cv_auc": 0.5,
+      "train_accuracy": 0.79625
+    },
+    "Logistic regression": {
+      "cv_accuracy": 0.8108749999999999,
+      "cv_auc": 0.7631071163717964,
+      "train_accuracy": 0.8120625
+    },
+    "KNN with K=1": {
+      "cv_accuracy": 0.80325,
+      "cv_auc": 0.6947607169342489,
+      "train_accuracy": 0.9996875000000001
+    }
+  },
+  "cv_auc": 0.8446013233042156,
+  "cv_accuracy": 0.843125,
+  "cv_train_accuracy": 0.8447812499999999,
+  "test": {
+    "accuracy": 0.848,
+    "majority_accuracy": 0.7965,
+    "auc": 0.8450476670815654,
+    "train_accuracy": 0.846875,
+    "train_auc": 0.8581126060617735,
+    "recall_flagged": 0.8206388206388207,
+    "flagged_share": 0.412
+  },
+  "bands": {
+    "lower": {
+      "share_of_people": 0.588,
+      "actual_churn_rate": 0.06207482993197279
+    },
+    "moderate": {
+      "share_of_people": 0.2785,
+      "actual_churn_rate": 0.25493716337522443
+    },
+    "higher": {
+      "share_of_people": 0.1335,
+      "actual_churn_rate": 0.7191011235955056
+    }
+  },
+  "rows": 10000,
+  "test_rows": 2000,
+  "churn_rate": 0.2037,
+  "thresholds": {
+    "low": 0.15,
+    "high": 0.4
+  },
+  "feature_stats": {
+    "age": {
+      "min": 18.0,
+      "max": 92.0,
+      "median": 37.0
+    },
+    "credit_score": {
+      "min": 350.0,
+      "max": 850.0,
+      "median": 652.0
+    },
+    "balance": {
+      "min": 0.0,
+      "max": 250898.09,
+      "median": 97198.54000000001
+    },
+    "products": {
+      "min": 1.0,
+      "max": 4.0,
+      "median": 1.0
+    }
+  }
+}
