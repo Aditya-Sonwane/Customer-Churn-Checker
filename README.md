@@ -48,7 +48,7 @@ churn-checker/
 Requires Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/churn-checker.git
+git clone https://github.com/Aditya-Sonwane/Customer-Churn-Checker.git
 cd churn-checker
 
 python -m venv .venv
